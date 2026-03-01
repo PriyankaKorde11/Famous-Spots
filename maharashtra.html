@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MahaTravel | Explore Maharashtra</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">MAHA<span>EXPLORE</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#booking" class="btn-nav">Plan My Trip</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-overlay">
+            <h1>Experience the Majesty of <br><span>Maharashtra</span></h1>
+            <p>From the Sahyadri mountains to the Konkan coast. Your journey begins here.</p>
+            <a href="#destinations" class="explore-btn">See Famous Spots</a>
+        </div>
+    </header>
+
+    <section class="destinations" id="destinations">
+        <h2 class="title">Famous <span>Tourist Spots</span></h2>
+        <div class="grid">
+            <div class="spot-card">
+                <img src="https://images.unsplash.com/photo-1595658189125-0241e4b21c43?w=500" alt="Gateway of India">
+                <div class="info">
+                    <h3>Gateway of India</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Mumbai</p>
+                    <button onclick="showDetails('Mumbai', 'The iconic arch built during the 20th century.')">View More</button>
+                </div>
+            </div>
+            <div class="spot-card">
+                <img src="https://images.unsplash.com/photo-1598971861713-54ad16a7e72e?w=500" alt="Ajanta Caves">
+                <div class="info">
+                    <h3>Ajanta Caves</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Aurangabad</p>
+                    <button onclick="showDetails('Ajanta', 'Ancient Buddhist rock-cut caves dating back to 2nd century BC.')">View More</button>
+                </div>
+            </div>
+            <div class="spot-card">
+                <img src="https://images.unsplash.com/photo-1626082895617-2c6de3476af7?w=500" alt="Mahabaleshwar">
+                <div class="info">
+                    <h3>Mahabaleshwar</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Satara</p>
+                    <button onclick="showDetails('Mahabaleshwar', 'Famous hill station known for strawberries and pleasant weather.')">View More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="booking" id="booking">
+        <div class="booking-form">
+            <h2>Book Your <span>Guide</span></h2>
+            <form id="travelForm">
+                <input type="text" placeholder="Your Name" required>
+                <select id="destination-select">
+                    <option value="mumbai">Mumbai</option>
+                    <option value="pune">Pune</option>
+                    <option value="aurangabad">Aurangabad</option>
+                    <option value="konkan">Konkan Coast</option>
+                </select>
+                <button type="submit">Check Availability</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
